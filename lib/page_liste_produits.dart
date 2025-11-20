@@ -18,8 +18,8 @@ class ListeProduits extends StatelessWidget {
       prix: 900.0,
     ),
     Produit(
-      nom: "Casque Audio",
-      description: "Casque avec réduction de bruit active.",
+      nom: "Casque Bluetooth",
+      description: "Casque sans fils avec reduction de bruit.",
       prix: 150.0,
     ),
   ];
